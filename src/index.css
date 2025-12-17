@@ -1,0 +1,7 @@
+@import "tailwindcss";
+body{
+    background: #fff0f0;
+}
+.pink-switch.ant-switch-checked {
+  background-color: #ec4899; /* pink-500 */
+}

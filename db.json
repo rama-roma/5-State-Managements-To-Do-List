@@ -1,0 +1,34 @@
+{
+  "data": [
+    {
+      "id": "1",
+      "name": "Ramziya",
+      "status": false
+    },
+    {
+      "id": "4",
+      "name": "Sabrinajon",
+      "status": false
+    },
+    {
+      "id": "5",
+      "name": "Maryam",
+      "status": false
+    },
+    {
+      "name": "Anisajon",
+      "status": true,
+      "id": "6"
+    },
+    {
+      "name": "Shukronajon",
+      "status": true,
+      "id": "2fc5"
+    },
+    {
+      "id": "4ad2",
+      "name": "Maga",
+      "status": true
+    }
+  ]
+}
