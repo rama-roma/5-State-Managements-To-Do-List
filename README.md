@@ -1,73 +1,117 @@
-# React + TypeScript + Vite
+# State Management Playground (Sync & Async)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean educational project that demonstrates multiple state management approaches in React — both synchronous and asynchronous.
 
-Currently, two official plugins are available:
+This repository is built for learning, comparison, and clarity.
+Each state manager is implemented separately but follows the same Todo logic, making differences easy to understand.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🚀 Tech Stack
 
-## React Compiler
+React + TypeScript
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Vite
 
-## Expanding the ESLint configuration
+Tailwind CSS
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Ant Design
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+JSON Server (for async examples)
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+🧠 State Management Libraries Covered
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+✅ Context API
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+✅ Jotai
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+✅ Redux Toolkit
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+✅ MobX
+
+✅ Zustand
+
+Each library has:
+
+Sync version
+
+Async version
+
+List page
+
+Details (Info) page
+
+
+📂 Project Structure
+src/
+├─ components/
+│  └─ linkButton.tsx
+│
+├─ pages/
+│  ├─ context/
+│  │  └─ infoSyncContext.tsx
+│  │
+│  ├─ jotai/
+│  │  ├─ asyncJotai.tsx
+│  │  ├─ infoAsyncJotai.tsx
+│  │  └─ infoSyncJotai.tsx
+│  │
+│  ├─ mobX/
+│  │  ├─ asyncMobX.tsx
+│  │  ├─ infoAsyncMobX.tsx
+│  │  └─ infoSyncMobX.tsx
+│  │
+│  ├─ redux/
+│  │  ├─ asyncRedux.tsx
+│  │  ├─ infoAsyncRedux.tsx
+│  │  └─ infoSyncRedux.tsx
+│  │
+│  ├─ zustand/
+│  │  ├─ asyncZustand.tsx
+│  │  ├─ infoAsyncZustand.tsx
+│  │  └─ infoSyncZustand.tsx
+│  │
+│  ├─ home.tsx
+│  ├─ context.tsx
+│  ├─ jotai.tsx
+│  ├─ mobX.tsx
+│  ├─ redux.tsx
+│
+├─ store/
+│  ├─ context/
+│  ├─ jotai/
+│  │  ├─ todo.ts
+│  │  └─ todos.ts
+│  ├─ mobX/
+│  │  ├─ todo.ts
+│  │  └─ todos.ts
+│  ├─ redux/
+│  │  ├─ reducers/
+│  │  └─ store.ts
+│  └─ zustand/
+│     ├─ todo.ts
+│     └─ todos.ts
+│
+├─ App.tsx
+├─ layout.tsx
+├─ main.tsx
+├─ index.css
+│
+├─ db.json
+└─ package.json
+
+⚙️ Features
+
+🔍 Search todos
+
+🎯 Filter by status (All / Active / Inactive)
+
+➕ Add new todo
+
+✏️ Edit todo
+
+🗑️ Delete todo
+
+🔄 Toggle status
+
+📄 Separate Info page for each item
+
+🌸 Consistent pink-themed UI
